@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Kerem Kaya, Sabancı University, Istanbul. Computer Science and Engineering student who builds software end to end: C# and Unity, C and C++ on Linux, SQL and NoSQL databases, Flutter. Graduating January 2028 (expected). EU citizen, no visa needed in the EU. Languages: Turkish, English C1, German A2.">
+  <img src="assets/header-light.svg" width="100%" alt="Kerem Kaya, Sabancı University, Istanbul. Computer Science and Engineering student who builds software end to end: C# and Unity, C and C++ on Linux, SQL and NoSQL databases, Flutter. Graduating June 2028 (expected). EU citizen, no visa needed in the EU. Languages: Turkish, English C1, German A2.">
 </picture>
 
 [Email](mailto:keremkaya0541@hotmail.com) &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/kerem-kaya-5918a1281)
